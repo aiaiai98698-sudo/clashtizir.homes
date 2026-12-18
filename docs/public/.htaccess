@@ -1,0 +1,55 @@
+# Apache Static Deployment Rules for clashtizir.homes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes -MultiViews
+
+# Explicit MIME types for modern static assets & Pagefind WASM
+<IfModule mod_mime.c>
+  AddType application/wasm .wasm
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType application/xml .xml
+  AddType text/plain .txt
+</IfModule>
+
+# Canonical HTTPS + bare-domain redirect (triggers ONLY on production host; safe on localhost/preview)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.clashtizir\.homes$ [NC]
+  RewriteRule ^(.*)$ https://clashtizir.homes/$1 [R=301,L]
+  RewriteCond %{HTTP_HOST} ^clashtizir\.homes$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^(.*)$ https://clashtizir.homes/$1 [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^robots\.txt$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+
+  <FilesMatch "^(sitemap|rss)\.xml$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  <FilesMatch "\.(png|jpe?g|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+
+  <FilesMatch "\.(wasm|pagefind|pf_meta|pf_index|pf_fragment)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/xml application/javascript application/json image/svg+xml application/wasm
+</IfModule>

@@ -1,0 +1,560 @@
+[
+  {
+    "order": 1,
+    "id": "clash-verge-rev",
+    "slug": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "platformsRaw": "Windows、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Clash Verge Rev 是面向 Windows、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 2,
+    "id": "v2rayn",
+    "slug": "v2rayn",
+    "name": "v2rayN",
+    "platformsRaw": "Windows、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "v2rayN 是面向 Windows、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 3,
+    "id": "flclash",
+    "slug": "flclash",
+    "name": "FlClash",
+    "platformsRaw": "Windows、Android、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "FlClash 是面向 Windows、Android、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 4,
+    "id": "clash-nyanpasu",
+    "slug": "clash-nyanpasu",
+    "name": "Clash Nyanpasu",
+    "platformsRaw": "Windows、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Clash Nyanpasu 是面向 Windows、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 5,
+    "id": "hiddify",
+    "slug": "hiddify",
+    "name": "Hiddify",
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "sing-box",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Hiddify 是面向 Windows、Android、iOS/iPadOS、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 6,
+    "id": "karing",
+    "slug": "karing",
+    "name": "Karing",
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "sing-box",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Karing 是面向 Windows、Android、iOS/iPadOS、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 7,
+    "id": "clash-mi",
+    "slug": "clash-mi",
+    "name": "Clash Mi",
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Clash Mi 是面向 Windows、Android、iOS/iPadOS、macOS、Linux 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 8,
+    "id": "clash-party",
+    "slug": "clash-party",
+    "name": "Clash Party",
+    "platformsRaw": "Windows（原资料）；macOS、Linux安装包需按发行版核对",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Clash Party 是面向 Windows（原资料）；macOS、Linux安装包需按发行版核对 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 9,
+    "id": "v2rayng",
+    "slug": "v2rayng",
+    "name": "v2rayNG",
+    "platformsRaw": "Android",
+    "platforms": [
+      "android"
+    ],
+    "officialUrl": "https://github.com/mihomo-party-org/clash-party/releases",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "v2rayNG 是面向 Android 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 10,
+    "id": "clash-meta-for-android",
+    "slug": "clash-meta-for-android",
+    "name": "Clash Meta for Android",
+    "platformsRaw": "Android",
+    "platforms": [
+      "android"
+    ],
+    "officialUrl": "",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Clash Meta for Android 是面向 Android 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 11,
+    "id": "nekobox-android",
+    "slug": "nekobox-android",
+    "name": "NekoBox for Android",
+    "platformsRaw": "Android",
+    "platforms": [
+      "android"
+    ],
+    "officialUrl": "",
+    "core": "协议支持：",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "NekoBox for Android 是面向 Android 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 12,
+    "id": "sing-box-android",
+    "slug": "sing-box-android",
+    "name": "sing-box for Android",
+    "platformsRaw": "Android",
+    "platforms": [
+      "android"
+    ],
+    "officialUrl": "",
+    "core": "sing-box",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "sing-box for Android 是面向 Android 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 13,
+    "id": "shadowrocket",
+    "slug": "shadowrocket",
+    "name": "Shadowrocket",
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "付费软件（以 App Store / 官网为准）",
+    "intro": "Shadowrocket 是面向 iOS/iPadOS（原资料）；其他Apple设备以商店为准 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 14,
+    "id": "stash",
+    "slug": "stash",
+    "name": "Stash",
+    "platformsRaw": "iOS/iPadOS（原资料）；Apple TV等以商店为准",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "付费软件（以 App Store / 官网为准）",
+    "intro": "Stash 是面向 iOS/iPadOS（原资料）；Apple TV等以商店为准 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 15,
+    "id": "quantumult-x",
+    "slug": "quantumult-x",
+    "name": "Quantumult X",
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "付费软件（以 App Store / 官网为准）",
+    "intro": "Quantumult X 是面向 iOS/iPadOS（原资料）；其他Apple设备以商店为准 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 16,
+    "id": "surge-ios",
+    "slug": "surge-ios",
+    "name": "Surge 5",
+    "platformsRaw": "iOS/iPadOS",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "付费软件（以 App Store / 官网为准）",
+    "intro": "Surge 5 是面向 iOS/iPadOS 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 17,
+    "id": "sing-box-ios",
+    "slug": "sing-box-ios",
+    "name": "sing-box for iOS",
+    "platformsRaw": "iOS/iPadOS",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "sing-box",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "sing-box for iOS 是面向 iOS/iPadOS 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 18,
+    "id": "streisand",
+    "slug": "streisand",
+    "name": "Streisand",
+    "platformsRaw": "iOS/iPadOS",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Streisand 是面向 iOS/iPadOS 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 19,
+    "id": "potatso",
+    "slug": "potatso",
+    "name": "Potatso",
+    "platformsRaw": "iOS/iPadOS（原资料）",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Potatso 是面向 iOS/iPadOS（原资料） 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 20,
+    "id": "oneclick",
+    "slug": "oneclick",
+    "name": "OneClick",
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "platforms": [
+      "ios"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "OneClick 是面向 iOS/iPadOS（原资料）；其他Apple设备以商店为准 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 21,
+    "id": "surge-mac",
+    "slug": "surge-mac",
+    "name": "Surge Mac",
+    "platformsRaw": "macOS",
+    "platforms": [
+      "macos"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "付费软件（以 App Store / 官网为准）",
+    "intro": "Surge Mac 是面向 macOS 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 22,
+    "id": "sing-box-macos",
+    "slug": "sing-box-macos",
+    "name": "sing-box for macOS",
+    "platformsRaw": "macOS",
+    "platforms": [
+      "macos"
+    ],
+    "officialUrl": "",
+    "core": "sing-box",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "sing-box for macOS 是面向 macOS 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 23,
+    "id": "v2raya",
+    "slug": "v2raya",
+    "name": "v2rayA",
+    "platformsRaw": "Linux、部分路由与网关（原资料）；项目亦列Windows、macOS",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "v2rayA 是面向 Linux、部分路由与网关（原资料）；项目亦列Windows、macOS 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 24,
+    "id": "sing-box-desktop",
+    "slug": "sing-box-desktop",
+    "name": "sing-box for Desktop",
+    "platformsRaw": "Linux（原资料）；官方目录另列Windows",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "officialUrl": "",
+    "core": "sing-box",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "sing-box for Desktop 是面向 Linux（原资料）；官方目录另列Windows 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 25,
+    "id": "openclash",
+    "slug": "openclash",
+    "name": "OpenClash",
+    "platformsRaw": "OpenWrt",
+    "platforms": [
+      "openwrt"
+    ],
+    "officialUrl": "",
+    "core": "Mihomo",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "OpenClash 是面向 OpenWrt 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 26,
+    "id": "passwall2",
+    "slug": "passwall2",
+    "name": "PassWall2",
+    "platformsRaw": "OpenWrt",
+    "platforms": [
+      "openwrt"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "PassWall2 是面向 OpenWrt 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 27,
+    "id": "nikki",
+    "slug": "nikki",
+    "name": "Nikki",
+    "platformsRaw": "OpenWrt",
+    "platforms": [
+      "openwrt"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "Nikki 是面向 OpenWrt 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "order": 28,
+    "id": "homeproxy",
+    "slug": "homeproxy",
+    "name": "HomeProxy",
+    "platformsRaw": "OpenWrt/ImmortalWrt环境（具体固件需核实）",
+    "platforms": [
+      "openwrt"
+    ],
+    "officialUrl": "",
+    "core": "多内核/独立内核",
+    "protocols": "Shadowsocks / VLESS / VMess / Trojan（以官方版本为准）",
+    "subscriptionSupport": "支持标准订阅导入（部分机场专属格式需核对）",
+    "pricing": "开源或免费分发（以官方渠道为准）",
+    "intro": "HomeProxy 是面向 OpenWrt/ImmortalWrt环境（具体固件需核实） 的代理客户端软件，可配合第三方机场订阅进行节点管理与规则分流。",
+    "limitations": "客户端本身不含节点服务，请仅从官方仓库或正规应用商店获取安装包。",
+    "faqs": [],
+    "updatedAt": "2026-12-09"
+  }
+]

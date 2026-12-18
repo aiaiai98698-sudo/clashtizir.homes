@@ -1,0 +1,473 @@
+/* ==========================================================================
+   clash梯子软件 (clashtizir.homes) — Original Light Tech Editorial Theme
+   + Dark Network Observatory Card Tokens (#101827)
+   ========================================================================== */
+
+:root {
+  /* Light Editorial Palette */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f8fafc;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f1f5f9;
+  --vp-c-border: #e2e8f0;
+  --vp-c-divider: #e2e8f0;
+  --vp-c-gutter: #e2e8f0;
+
+  --vp-c-text-1: #0f172a;
+  --vp-c-text-2: #475569;
+  --vp-c-text-3: #64748b;
+
+  --vp-c-brand-1: #1d4ed8;
+  --vp-c-brand-2: #1e40af;
+  --vp-c-brand-3: #2563eb;
+  --vp-c-brand-soft: rgba(29, 78, 216, 0.08);
+
+  --ct-teal: #0f766e;
+  --ct-teal-soft: rgba(15, 118, 110, 0.1);
+  --ct-amber: #b45309;
+  --ct-amber-soft: rgba(180, 83, 9, 0.1);
+  --ct-rose: #be123c;
+  --ct-rose-soft: rgba(190, 18, 60, 0.09);
+
+  /* Dark Network Observatory Tokens (V2.0 Chart Spec) */
+  --obs-bg: #101827;
+  --obs-panel: #172235;
+  --obs-panel-2: #1e2b40;
+  --obs-border: #334155;
+  --obs-grid: #29374b;
+  --obs-text: #f1f5f9;
+  --obs-muted: #b3c0d1;
+  --obs-neutral: #8ca9d6;
+  --obs-ok: #54c6a0;
+  --obs-warn: #e7b96b;
+  --obs-err: #f08b94;
+  --obs-unknown: #a0aabc;
+
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  --vp-font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
+
+  --vp-layout-max-width: 1420px;
+}
+
+/* Numeric readability everywhere */
+.tabular-nums,
+table td,
+.ct-metric-val,
+.obs-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Navbar refinement */
+.VPNavBar {
+  border-bottom: 1px solid var(--vp-c-border) !important;
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(10px);
+}
+
+.VPNavBarTitle .title {
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  color: var(--vp-c-text-1);
+}
+
+/* Prevent 768px-959px tablet horizontal overflow by keeping mobile menu active up to 959px */
+@media (min-width: 768px) and (max-width: 959px) {
+  .VPNavBarMenu {
+    display: none !important;
+  }
+  .VPNavBarHamburger {
+    display: flex !important;
+  }
+}
+
+/* Editorial Content Typography */
+.vp-doc h1 {
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.vp-doc h2 {
+  letter-spacing: -0.015em;
+  font-weight: 700;
+  border-top: 1px solid var(--vp-c-border);
+  padding-top: 24px;
+  margin-top: 40px;
+}
+
+.vp-doc p {
+  line-height: 1.78;
+}
+
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.vp-doc th {
+  background: var(--vp-c-bg-alt);
+  color: var(--vp-c-text-1);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Reusable Editorial Surface & Card Primitives
+   ========================================================================== */
+.ct-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.ct-section {
+  padding: 40px 0;
+}
+
+.ct-card {
+  background: #ffffff;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 14px;
+  padding: 20px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ct-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.12);
+}
+
+.ct-card-featured {
+  border: 1.5px solid #93c5fd;
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 45%);
+}
+
+.ct-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ct-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ct-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 960px) {
+  .ct-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ct-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .ct-grid-2,
+  .ct-grid-3,
+  .ct-grid-4 { grid-template-columns: 1fr; }
+  .ct-card { padding: 16px; }
+}
+
+/* Badges (strictly Chinese user-facing labels) */
+.ct-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ct-badge-primary { background: rgba(29, 78, 216, 0.1); color: #1d4ed8; }
+.ct-badge-teal { background: var(--ct-teal-soft); color: var(--ct-teal); }
+.ct-badge-amber { background: var(--ct-amber-soft); color: var(--ct-amber); }
+.ct-badge-slate { background: #f1f5f9; color: #334155; }
+.ct-badge-rose { background: var(--ct-rose-soft); color: var(--ct-rose); }
+
+/* Buttons */
+.ct-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.ct-btn-primary {
+  background: #1d4ed8;
+  color: #ffffff !important;
+}
+
+.ct-btn-primary:hover {
+  background: #1e40af;
+}
+
+.ct-btn-outline {
+  background: #ffffff;
+  color: #0f172a !important;
+  border-color: #cbd5e1;
+}
+
+.ct-btn-outline:hover {
+  border-color: #1d4ed8;
+  color: #1d4ed8 !important;
+}
+
+.ct-btn-sm {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* Commercial Disclosure Notice */
+.ct-disclosure {
+  margin: 14px 0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #64748b;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* Filter Toolbar */
+.ct-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 18px 0 22px;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.ct-input,
+.ct-select {
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.ct-input:focus,
+.ct-select:focus {
+  outline: 2px solid rgba(29, 78, 216, 0.25);
+  border-color: #1d4ed8;
+}
+
+.ct-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ct-pill.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* ==========================================================================
+   Dark Network Observatory Embedded Cards (#101827)
+   ========================================================================== */
+.obs-card {
+  background: var(--obs-bg);
+  color: var(--obs-text);
+  border: 1px solid var(--obs-border);
+  border-radius: 16px;
+  padding: 22px;
+  margin: 24px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.obs-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--obs-grid);
+  margin-bottom: 18px;
+}
+
+.obs-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  color: var(--obs-text) !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+}
+
+.obs-sub {
+  color: var(--obs-muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.obs-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid var(--obs-border);
+  background: var(--obs-panel);
+  color: var(--obs-text);
+}
+
+.obs-tag-ok { border-color: rgba(84, 198, 160, 0.45); color: var(--obs-ok); }
+.obs-tag-warn { border-color: rgba(231, 185, 107, 0.45); color: var(--obs-warn); }
+.obs-tag-err { border-color: rgba(240, 139, 148, 0.45); color: var(--obs-err); }
+.obs-tag-muted { border-color: var(--obs-border); color: var(--obs-unknown); }
+
+.obs-panel {
+  background: var(--obs-panel);
+  border: 1px solid var(--obs-border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.obs-panel-2 {
+  background: var(--obs-panel-2);
+  border: 1px solid var(--obs-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.obs-table-wrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid var(--obs-border);
+}
+
+.obs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: var(--obs-text);
+  display: table !important;
+  margin: 0 !important;
+}
+
+.obs-table th {
+  background: var(--obs-panel-2) !important;
+  color: var(--obs-muted) !important;
+  border-bottom: 1px solid var(--obs-border) !important;
+  border-color: var(--obs-border) !important;
+  padding: 9px 11px !important;
+  text-align: left;
+  font-weight: 600;
+}
+
+.obs-table td {
+  background: var(--obs-panel) !important;
+  color: var(--obs-text) !important;
+  border-color: var(--obs-grid) !important;
+  padding: 9px 11px !important;
+}
+
+.obs-foot {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--obs-grid);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--obs-muted);
+}
+
+.obs-watermark {
+  color: rgba(179, 192, 209, 0.52);
+  font-family: var(--vp-font-family-mono);
+  font-size: 11px;
+}
+
+.obs-img-frame {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--obs-border);
+  background: #0b1120;
+}
+
+.obs-img-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Lightbox modal */
+.ct-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(15, 23, 42, 0.86);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.ct-modal-body {
+  max-width: 1080px;
+  max-height: 92vh;
+  overflow: auto;
+  background: #101827;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 16px;
+  color: #f1f5f9;
+}
+
+/* Home custom layout cleanup */
+.ct-home-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+
+@media (max-width: 640px) {
+  .ct-home-wrap { padding: 18px 16px 48px; }
+  .obs-card { padding: 16px; }
+}
+
+/* Accessibility & reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

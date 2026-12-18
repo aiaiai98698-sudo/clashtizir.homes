@@ -1,0 +1,29 @@
+{
+  "name": "clashtizir-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "clash梯子软件 (clashtizir.homes) — Clash 客户端选型、实测机场数据库与消费决策平台",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "postbuild": "node scripts/postbuild.mjs && npx pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "preview": "vitepress preview docs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "audit:e2e": "node scripts/audit-playwright.mjs",
+    "audit:all": "npm run audit:content && npm run audit:seo && npm run audit:prelaunch && npm run audit:e2e",
+    "indexnow": "node scripts/indexnow.mjs --dry-run"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "playwright-core": "^1.66.1"
+  }
+}
